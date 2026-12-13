@@ -4,3 +4,7 @@
 # Archivos temporales del sistema operativo
 .DS_Store
 Thumbs.db
+
+.obsidian/
+.DS_Store
+Thumbs.db
