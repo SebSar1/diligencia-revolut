@@ -67,3 +67,14 @@ El [índice de fuentes](Fuentes.md) reúne las referencias, los enlaces oficiale
 3. En la fila azul, abre **Consultar la ley** para revisar la protección desde el diseño. Sigue **Plazos y destinatarios** para contrastar los avisos con la reforma de 2026. En [H1](03-Hallazgos.md) encontrarás los responsables y las pruebas propuestas.
 
 **Evidencias de IA** · [Índice y método](Uso-de-IA.md) · [Contraste normativo](evidencias-ia/interaccion-1.md) · [Comparación de acciones](evidencias-ia/interaccion-2.md)
+
+## Difusión en redes sociales
+
+Como parte del taller de Debida Diligencia en la Industria del Software, se publicó en LinkedIn una infografía sobre el hallazgo prioritario H1, diferenciando los hechos documentados, los riesgos hipotéticos y las recomendaciones del grupo.
+
+- **Red social:** LinkedIn.
+- **Hallazgo:** H1 - Acceso privilegiado y respuesta ante incidentes.
+- **Fecha de publicación:** 15 de diciembre de 2026.
+- **Publicación:** [Revolut en Ecuador: la importancia de prevenir antes de operar](https://lnkd.in/p/eycXzCmy).
+
+**Notas relacionadas:** [Hallazgos](03-Hallazgos.md) · [Decisión prioritaria](04-Decision-Prioritaria.md) · [Caso real](05-Caso-Real.md) · [Fuentes](Fuentes.md).
