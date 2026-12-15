@@ -1,34 +1,69 @@
-# Revolut en Ecuador
-**Escuela Politécnica Nacional · Profesionalismo en Informática**
-**Grupo 5** · Debida diligencia de software · 15 de diciembre de 2026
+![Revolut en Ecuador · Debida diligencia de software · Escuela Politécnica Nacional · Grupo 5](adjuntos/portada-academica.svg)
 
-## ¿Qué debe hacer Revolut antes de abrir el registro?
+**Profesionalismo en Informática** · 15 de diciembre de 2026
 
-**Limitar los permisos de soporte y ensayar cómo responder a un incidente.** Desde soporte se podrían consultar datos del registro y de pagos. Una alerta puede llegar después de una consulta indebida. Por eso proponemos reducir desde el inicio lo que cada agente puede ver y comprobarlo con una cuenta de prueba.
+| Equipo · Grupo 5 | Aporte al expediente |
+| :--- | :--- |
+| Sebastián Alexander Sarasti Larrea | [Empresa y procesos](01-Caracterizacion-Empresa.md) · Temas 1, 2 y 7 |
+| Saúl Gonzalo Tualombo Benavides | [Marco regulatorio](02-Marco-Regulatorio.md) · Temas 3 a 6 y [fuentes](Fuentes.md) |
+| Doménica Judith Cárdenas Fonseca | [Hallazgos y pruebas de cumplimiento](03-Hallazgos.md) |
+| Salma Yossie Morales Ojeda | [Decisión prioritaria](04-Decision-Prioritaria.md) y [caso real](05-Caso-Real.md) |
+| Javier Esteban Quilumba Lema | [Canvas](Mapa-de-debida-diligencia.canvas), integración y entrega |
+| Priscila Salomé Pazmiño Santacruz | [Evidencias de IA](Uso-de-IA.md), difusión y defensa |
 
-**[[Mapa-de-debida-diligencia.canvas|Abrir el mapa de debida diligencia]]** · [[04-Decision-Prioritaria|Comparar las dos acciones]] · [[05-Caso-Real|Consultar el caso de 2022]]
+[**Abrir el mapa en Obsidian**](Mapa-de-debida-diligencia.canvas) · [Revisar la decisión](04-Decision-Prioritaria.md) · [Consultar las fuentes](Fuentes.md)
+
+## ¿Qué estamos evaluando?
+
+El grupo estudia qué tendría que resolver Revolut para ofrecer **cuentas personales y pagos a residentes en Ecuador**. La [documentación revisada](01-Caracterizacion-Empresa.md) describe envíos de dinero desde España a Ecuador. Abrir una cuenta con residencia en Ecuador es el escenario que proponemos evaluar. Quedan por confirmar la entidad contratante, el producto, los proveedores y la autorización aplicable.
+
+## ¿Qué debería hacer primero Revolut?
+
+> **H1 · Primer control operativo.** Antes de habilitar el registro, proponemos limitar los permisos de soporte y ensayar la respuesta a incidentes. Un agente que confirma un pago necesita consultar su estado. Si también puede ver la cédula completa, una sola cuenta comprometida podría exponer datos de identidad y de pagos.
+
+**Por qué tiene prioridad.** Las alertas y la capacitación ayudan a detectar consultas anómalas y reconocer engaños. Reducir los permisos también limita qué datos quedarían expuestos si el engaño tiene éxito. [Comparación de las dos acciones](04-Decision-Prioritaria.md)
+
+**Cómo comprobarlo.** Con un perfil ordinario y datos ficticios, el agente debe poder confirmar el pago con la cédula oculta. Comprobaríamos que la bitácora identifica al agente, la consulta y su hora. En el simulacro compararíamos los destinatarios y plazos aplicables con las horas de detección y los acuses simulados. Si el agente ve la cédula sin justificación o falta el registro de su consulta, pediríamos corregir el control y repetir la prueba.
+
+## Hallazgos y evidencias
+
+![7 temas regulatorios · 3 hallazgos · 2 verificaciones de IA](adjuntos/alcance.svg)
+
+En el [incidente de 2022](05-Caso-Real.md), la autoridad lituana señaló preliminarmente el uso de ingeniería social. El grupo eligió soporte como escenario para evaluar el alcance de los permisos. Revolut tendría que confirmar qué datos puede consultar cada perfil.
+
+| Hallazgo y prioridad | Pregunta de verificación | Evidencia solicitada |
+| :--- | :--- | :--- |
+| **H1 · Soporte** (crítica) | ¿Puede el agente resolver la consulta con los datos mínimos? | Matriz de permisos, bitácora y acta del simulacro. |
+| **H2 · Biometría e IA** (alta) | ¿Cómo se revisa un rechazo automático del registro? | Evaluación de impacto y registro de una revisión humana. |
+| **H3 · Contratos y transferencias** (alta) | ¿Quién recibe los datos y qué términos aceptó el cliente? | Inventario de destinos, contratos y copia de la versión aceptada. |
+
+## Los siete temas regulatorios
+
+La [matriz de aplicabilidad](02-Marco-Regulatorio.md) explica qué aplica al escenario planteado, qué depende de información pendiente y qué queda fuera del alcance. Estas preguntas permiten localizar el análisis de cada tema.
+
+| Tema | Pregunta aplicada a Revolut |
+| :--- | :--- |
+| 1. Código Orgánico Integral Penal y delitos informáticos | ¿Qué conducta se investiga y qué relación tiene el hecho con Ecuador? |
+| 2. Protección de datos personales | ¿Quién decide para qué se usa la biometría y qué justifica su tratamiento? |
+| 3. Comercio electrónico, firmas electrónicas y mensajes de datos | ¿Cómo probar qué términos vio y aceptó el cliente en la aplicación? |
+| 4. Transparencia y acceso a la información pública | ¿Qué cambiaría si una entidad pública delegara un servicio a Revolut? |
+| 5. Propiedad intelectual | ¿Quién tiene los derechos sobre el código y qué licencias permiten usarlo? |
+| 6. Contratos de software | ¿Qué ofrece Revolut al cliente y qué exige a sus proveedores tecnológicos? |
+| 7. Ciberseguridad | ¿Qué incidente exige un aviso, quién lo recibe y cuándo empieza a correr el plazo? |
+
+## Documentos consultados
+
+- **Operación de Revolut.** Los términos personales, los avisos de privacidad y la lista de países admitidos ayudan a distinguir prácticas documentadas de supuestos sobre Ecuador.
+- **Contexto ecuatoriano.** Los boletines del Banco Central del Ecuador sobre remesas y pagos explican por qué el grupo eligió este mercado.
+- **Obligaciones.** El Registro Oficial, las resoluciones de la Superintendencia de Protección de Datos Personales y la normativa sectorial sustentan el análisis de aplicabilidad.
+- **Caso comparable.** El comunicado de la autoridad lituana permite contrastar los hechos del incidente de 2022 con el escenario de soporte que plantea el grupo.
+
+El [índice de fuentes](Fuentes.md) reúne las referencias, los enlaces oficiales y las copias locales. Para consultar una disposición, revisa también el control de vigencia y las reformas indicadas en esa nota.
 
 ## Cómo recorrer el expediente
 
-La posible entrada de Revolut en Ecuador es el escenario de análisis. Las prácticas documentadas en otros mercados orientan las preguntas que haríamos a la empresa. Los controles y las pruebas son propuestas del grupo.
+1. Descomprime el ZIP y abre en Obsidian la carpeta que contiene este README. En GitHub puedes leer las notas desde la tabla del equipo.
+2. Abre el [Canvas](Mapa-de-debida-diligencia.canvas) y sigue una fila de izquierda a derecha. Pulsa **Mayús + 2** para ampliar la tarjeta seleccionada y **Mayús + 1** para volver al mapa completo.
+3. En la fila azul, abre **Consultar la ley** para revisar la protección desde el diseño. Sigue **Plazos y destinatarios** para contrastar los avisos con la reforma de 2026. En [H1](03-Hallazgos.md) encontrarás los responsables y las pruebas propuestas.
 
-1. Identificar el proceso en [[01-Caracterizacion-Empresa|Empresa y operación]] y revisar los siete temas en [[02-Marco-Regulatorio#Matriz de aplicabilidad|la matriz regulatoria]].
-2. Elegir una fila del mapa. Cada flecha explica la relación entre tarjetas. Los enlaces abren la parte de la nota donde se desarrolla el análisis.
-3. Contrastar la norma en [[Fuentes|las fuentes oficiales y copias locales]] y consultar las dos verificaciones en [[Uso-de-IA|Uso de IA]].
-
-| Hallazgo | Pregunta para comprobar el control |
-| --- | --- |
-| [[03-Hallazgos#H1 — Acceso privilegiado en soporte y brecha de notificación de incidentes\|H1 · Soporte]] | ¿Puede el agente resolver una consulta sin ver la identificación completa y queda registro de su acceso? |
-| [[03-Hallazgos#H2 — Biometría en onboarding (KYC), decisiones automatizadas con IA y gobernanza local LOPDP\|H2 · Biometría]] | ¿Qué ocurre si el usuario solicita una revisión humana? |
-| [[03-Hallazgos#H3 — Flujos internacionales hacia subprocesadores y contratación electrónica B2C no localizada\|H3 · Contratos]] | ¿Podemos recuperar exactamente los términos que aceptó un cliente? |
-
-## Equipo
-
-| Integrante | Responsabilidad |
-| --- | --- |
-| SEBASTIAN ALEXANDER SARASTI LARREA | Empresa, datos, delitos informáticos y ciberseguridad |
-| SAUL GONZALO TUALOMBO BENAVIDES | Comercio electrónico, transparencia, propiedad intelectual, contratos y fuentes |
-| DOMENICA JUDITH CARDENAS FONSECA | Hallazgos y evidencias de cumplimiento |
-| SALMA YOSSIE MORALES OJEDA | Decisión prioritaria y caso comparable |
-| JAVIER ESTEBAN QUILUMBA LEMA | Mapa, navegación y entrega de la bóveda |
-| PRISCILA SALOME PAZMIÑO SANTACRUZ | Evidencias de IA, difusión y defensa |
+**Evidencias de IA** · [Índice y método](Uso-de-IA.md) · [Contraste normativo](evidencias-ia/interaccion-1.md) · [Comparación de acciones](evidencias-ia/interaccion-2.md)
