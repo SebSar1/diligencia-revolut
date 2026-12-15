@@ -1,0 +1,523 @@
+{
+  "nodes": [
+    {
+      "id": "h1",
+      "type": "group",
+      "label": "H1   /   Soporte y respuesta a incidentes   ·   PRIORIDAD",
+      "color": "4",
+      "x": -35,
+      "y": 380,
+      "width": 2710,
+      "height": 335
+    },
+    {
+      "id": "h10",
+      "x": 0,
+      "y": 410,
+      "width": 315,
+      "height": 285,
+      "color": "4",
+      "type": "text",
+      "text": "### Proceso\nUn agente atiende una consulta sobre un pago. ¿Qué información necesita ver?\n\n[[01-Caracterizacion-Empresa#P4 - Atención de derechos de privacidad, soporte y transferencia internacional de datos|Abrir P4]] · [[01-Caracterizacion-Empresa#P2 - Procesamiento de dinero electrónico, pagos, tarjetas y transferencias transfronterizas|Proceso relacionado]]"
+    },
+    {
+      "id": "h11",
+      "x": 465,
+      "y": 410,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Obligación\nSeguridad desde el diseño y aviso de vulneraciones según el riesgo.\n\n[[02-Marco-Regulatorio#7. Ciberseguridad y normativa ecuatoriana aplicable|LOPDP · arts. 37, 39, 43 y 46]]\n\n[Consultar la ley](https://www.gob.ec/sites/default/files/regulations/2022-08/Ley-Org%C3%A1nica-Protecci%C3%B3n-Datos-Personales.pdf#page=22)"
+    },
+    {
+      "id": "h12",
+      "x": 930,
+      "y": 410,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Riesgo\nPermisos excesivos podrían exponer documentos y datos financieros. Una respuesta tardía agravaría el daño.\n\n[[03-Hallazgos#H1 — Acceso privilegiado en soporte y brecha de notificación de incidentes|Abrir H1]]"
+    },
+    {
+      "id": "h13",
+      "x": 1395,
+      "y": 410,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Acción\nLimitar la vista por rol, exigir llaves de seguridad y ensayar la notificación.\n\n[[04-Decision-Prioritaria#1. ¿Qué debe hacer primero Revolut?|Decisión A]]"
+    },
+    {
+      "id": "h14",
+      "x": 1860,
+      "y": 410,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Responsable\nSeguridad, Jurídico y delegado de protección de datos.\n\n[[03-Hallazgos#H1 — Acceso privilegiado en soporte y brecha de notificación de incidentes|Funciones del equipo]]"
+    },
+    {
+      "id": "h15",
+      "x": 2325,
+      "y": 410,
+      "width": 315,
+      "height": 285,
+      "color": "4",
+      "type": "text",
+      "text": "### Evidencia\nCon un perfil ordinario, comprobar los campos ocultos y el registro del acceso. Revisar el acta del simulacro.\n\n[[04-Decision-Prioritaria#3. ¿Cómo comprobaríamos que Revolut lo hizo? (Evidencia verificable)|Cuatro pruebas]]"
+    },
+    {
+      "id": "h2",
+      "type": "group",
+      "label": "H2   /   Identidad y decisiones automatizadas",
+      "color": "5",
+      "x": -35,
+      "y": 790,
+      "width": 2710,
+      "height": 335
+    },
+    {
+      "id": "h20",
+      "x": 0,
+      "y": 820,
+      "width": 315,
+      "height": 285,
+      "color": "5",
+      "type": "text",
+      "text": "### Proceso\nLa aplicación compara el rostro con un documento. Un modelo puede marcar el alta como sospechosa.\n\n[[01-Caracterizacion-Empresa#P1 - Onboarding digital y verificación de identidad (KYC / KYB)|Abrir P1]] · [[01-Caracterizacion-Empresa#P3 - Monitoreo antifraude, prevención de lavado (AML) y decisiones automatizadas con IA|Proceso relacionado]]"
+    },
+    {
+      "id": "h21",
+      "x": 465,
+      "y": 820,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Obligación\nJustificar el uso de biometría y atender solicitudes de revisión de decisiones.\n\n[[02-Marco-Regulatorio#2. Protección de datos personales|LOPDP · arts. 20, 26 y 42]]"
+    },
+    {
+      "id": "h22",
+      "x": 930,
+      "y": 820,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Riesgo\nUna persona podría quedar excluida por un falso positivo sin poder solicitar revisión.\n\n[[03-Hallazgos#H2 — Biometría en onboarding (KYC), decisiones automatizadas con IA y gobernanza local LOPDP|Abrir H2]]"
+    },
+    {
+      "id": "h23",
+      "x": 1395,
+      "y": 820,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Acción\nEvaluar el impacto, ofrecer una alternativa y habilitar la revisión humana.\n\n[[03-Hallazgos#H2 — Biometría en onboarding (KYC), decisiones automatizadas con IA y gobernanza local LOPDP|Medidas propuestas]]"
+    },
+    {
+      "id": "h24",
+      "x": 1860,
+      "y": 820,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Responsable\nPrivacidad, Jurídico e Ingeniería de Producto.\n\n[[03-Hallazgos#H2 — Biometría en onboarding (KYC), decisiones automatizadas con IA y gobernanza local LOPDP|Funciones del equipo]]"
+    },
+    {
+      "id": "h25",
+      "x": 2325,
+      "y": 820,
+      "width": 315,
+      "height": 285,
+      "color": "5",
+      "type": "text",
+      "text": "### Evidencia\nRevisar la evaluación firmada. Probar la vía alternativa y seguir una solicitud hasta la respuesta humana.\n\n[[03-Hallazgos#H2 — Biometría en onboarding (KYC), decisiones automatizadas con IA y gobernanza local LOPDP|Verificación]]"
+    },
+    {
+      "id": "h3",
+      "type": "group",
+      "label": "H3   /   Transferencias y contratos digitales",
+      "color": "6",
+      "x": -35,
+      "y": 1200,
+      "width": 2710,
+      "height": 335
+    },
+    {
+      "id": "h30",
+      "x": 0,
+      "y": 1230,
+      "width": 315,
+      "height": 285,
+      "color": "6",
+      "type": "text",
+      "text": "### Proceso\nUn pago puede requerir proveedores en otros países. El cliente acepta los términos en la aplicación.\n\n[[01-Caracterizacion-Empresa#P2 - Procesamiento de dinero electrónico, pagos, tarjetas y transferencias transfronterizas|Abrir P2]] · [[01-Caracterizacion-Empresa#P4 - Atención de derechos de privacidad, soporte y transferencia internacional de datos|Proceso relacionado]]"
+    },
+    {
+      "id": "h31",
+      "x": 465,
+      "y": 1230,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Obligación\nDocumentar destinos, garantías y condiciones contractuales.\n\n[[02-Marco-Regulatorio#2. Protección de datos personales|LOPDP · arts. 55–60]] · [[02-Marco-Regulatorio#6. Contratos de software - proveedor y contratante|Defensa del Consumidor · arts. 41–43]]"
+    },
+    {
+      "id": "h32",
+      "x": 930,
+      "y": 1230,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Riesgo\nRevolut podría desconocer quién recibe los datos o carecer de prueba del texto aceptado.\n\n[[03-Hallazgos#H3 — Flujos internacionales hacia subprocesadores y contratación electrónica B2C no localizada|Abrir H3]]"
+    },
+    {
+      "id": "h33",
+      "x": 1395,
+      "y": 1230,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Acción\nInventariar destinos, revisar contratos y conservar la versión aceptada.\n\n[[03-Hallazgos#H3 — Flujos internacionales hacia subprocesadores y contratación electrónica B2C no localizada|Medidas propuestas]]"
+    },
+    {
+      "id": "h34",
+      "x": 1860,
+      "y": 1230,
+      "width": 315,
+      "height": 285,
+      "type": "text",
+      "text": "### Responsable\nJurídico, Proveedores, Privacidad y Producto.\n\n[[03-Hallazgos#H3 — Flujos internacionales hacia subprocesadores y contratación electrónica B2C no localizada|Funciones del equipo]]"
+    },
+    {
+      "id": "h35",
+      "x": 2325,
+      "y": 1230,
+      "width": 315,
+      "height": 285,
+      "color": "6",
+      "type": "text",
+      "text": "### Evidencia\nCotejar destinos con contratos. Abrir los términos sin aceptarlos y verificar que sigan pendientes. Recuperar después la versión aceptada.\n\n[[03-Hallazgos#H3 — Flujos internacionales hacia subprocesadores y contratación electrónica B2C no localizada|Verificación]]"
+    },
+    {
+      "id": "intro",
+      "x": 0,
+      "y": 0,
+      "width": 550,
+      "height": 275,
+      "color": "5",
+      "type": "text",
+      "text": "# Revolut en Ecuador\n**Debida diligencia de software**\n\n[[README|Guía del expediente]] · [[03-Hallazgos|Matriz de hallazgos]]\n\nCada fila enlaza un proceso con la prueba que pediríamos antes de abrir cuentas."
+    },
+    {
+      "id": "priority",
+      "x": 730,
+      "y": 0,
+      "width": 615,
+      "height": 275,
+      "color": "4",
+      "type": "text",
+      "text": "## ¿Qué haríamos primero?\nLimitar los permisos de soporte antes de recibir documentos. Las alertas y la capacitación por sí solas dejan el mismo volumen de datos a la vista.\n\n[[04-Decision-Prioritaria|Comparar A y B]] · [[05-Caso-Real|Incidente de 2022]]"
+    },
+    {
+      "id": "proof",
+      "x": 1530,
+      "y": 0,
+      "width": 810,
+      "height": 275,
+      "type": "text",
+      "text": "## ¿Cómo lo comprobaríamos?\nPedir a un agente de prueba que resuelva una consulta de pago. Debe poder ver su estado, con el documento oculto. Verificar el registro de la consulta y ensayar quién avisaría a quién y cuándo.\n\n[[02-Marco-Regulatorio#Rutas de notificación de una vulneración de datos personales|Rutas de aviso]] · [[Fuentes|Abrir fuentes]] · [[Uso-de-IA|Verificaciones con IA]]"
+    },
+    {
+      "id": "note0",
+      "x": 0,
+      "y": 1690,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "01-Caracterizacion-Empresa.md"
+    },
+    {
+      "id": "note1",
+      "x": 565,
+      "y": 1690,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "02-Marco-Regulatorio.md"
+    },
+    {
+      "id": "note2",
+      "x": 1130,
+      "y": 1690,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "03-Hallazgos.md"
+    },
+    {
+      "id": "note3",
+      "x": 1695,
+      "y": 1690,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "04-Decision-Prioritaria.md"
+    },
+    {
+      "id": "note4",
+      "x": 2260,
+      "y": 1690,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "05-Caso-Real.md"
+    },
+    {
+      "id": "note5",
+      "x": 0,
+      "y": 2075,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "Fuentes.md"
+    },
+    {
+      "id": "note6",
+      "x": 565,
+      "y": 2075,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "Uso-de-IA.md"
+    },
+    {
+      "id": "note7",
+      "x": 1130,
+      "y": 2075,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "evidencias-ia/interaccion-1.md"
+    },
+    {
+      "id": "note8",
+      "x": 1695,
+      "y": 2075,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "evidencias-ia/interaccion-2.md"
+    },
+    {
+      "id": "note9",
+      "x": 2260,
+      "y": 2075,
+      "width": 380,
+      "height": 300,
+      "type": "file",
+      "file": "README.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge0",
+      "fromNode": "h10",
+      "toNode": "h11",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "exige"
+    },
+    {
+      "id": "edge1",
+      "fromNode": "h11",
+      "toNode": "h12",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "si se incumple"
+    },
+    {
+      "id": "edge2",
+      "fromNode": "h12",
+      "toNode": "h13",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "se reduce con"
+    },
+    {
+      "id": "edge3",
+      "fromNode": "h13",
+      "toNode": "h14",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "a cargo de"
+    },
+    {
+      "id": "edge4",
+      "fromNode": "h14",
+      "toNode": "h15",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "aporta como prueba"
+    },
+    {
+      "id": "edge5",
+      "fromNode": "h20",
+      "toNode": "h21",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "exige"
+    },
+    {
+      "id": "edge6",
+      "fromNode": "h21",
+      "toNode": "h22",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "si se incumple"
+    },
+    {
+      "id": "edge7",
+      "fromNode": "h22",
+      "toNode": "h23",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "se reduce con"
+    },
+    {
+      "id": "edge8",
+      "fromNode": "h23",
+      "toNode": "h24",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "a cargo de"
+    },
+    {
+      "id": "edge9",
+      "fromNode": "h24",
+      "toNode": "h25",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "aporta como prueba"
+    },
+    {
+      "id": "edge10",
+      "fromNode": "h30",
+      "toNode": "h31",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "exige"
+    },
+    {
+      "id": "edge11",
+      "fromNode": "h31",
+      "toNode": "h32",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "si se incumple"
+    },
+    {
+      "id": "edge12",
+      "fromNode": "h32",
+      "toNode": "h33",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "se reduce con"
+    },
+    {
+      "id": "edge13",
+      "fromNode": "h33",
+      "toNode": "h34",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "a cargo de"
+    },
+    {
+      "id": "edge14",
+      "fromNode": "h34",
+      "toNode": "h35",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "aporta como prueba"
+    },
+    {
+      "id": "edge15",
+      "fromNode": "intro",
+      "toNode": "priority",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "prioriza H1"
+    },
+    {
+      "id": "edge16",
+      "fromNode": "priority",
+      "toNode": "proof",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "se verifica mediante"
+    },
+    {
+      "id": "edge17",
+      "fromNode": "note0",
+      "toNode": "note1",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "se analiza en"
+    },
+    {
+      "id": "edge18",
+      "fromNode": "note1",
+      "toNode": "note2",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "sustenta"
+    },
+    {
+      "id": "edge19",
+      "fromNode": "note2",
+      "toNode": "note3",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "orienta"
+    },
+    {
+      "id": "edge20",
+      "fromNode": "note3",
+      "toNode": "note4",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "se contrasta con"
+    },
+    {
+      "id": "edge21",
+      "fromNode": "note5",
+      "toNode": "note6",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "apoyan"
+    },
+    {
+      "id": "edge22",
+      "fromNode": "note6",
+      "toNode": "note7",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "incluye"
+    },
+    {
+      "id": "edge23",
+      "fromNode": "note7",
+      "toNode": "note8",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "se amplía con"
+    },
+    {
+      "id": "edge24",
+      "fromNode": "note8",
+      "toNode": "note9",
+      "fromSide": "right",
+      "toSide": "left",
+      "label": "se resume en"
+    }
+  ]
+}
