@@ -5,7 +5,7 @@
 | ID | Hallazgo | Proceso(s) | Marco normativo principal | Prioridad |
 | --- | --- | --- | --- | --- |
 | [[#H1 — Acceso privilegiado en soporte y brecha de notificación de incidentes\|H1]] | Acceso privilegiado en soporte y brecha de notificación de incidentes | P4 (impacto sobre datos de P1 y P2) | Ciberseguridad (2026), LOPDP (arts. 37, 39–43, 46) y COIP (arts. 14, 178, 229, 234, 234.3) | **Crítica (Atender primero)** → [[04-Decision-Prioritaria]] |
-| [[#H2 — Biometría en onboarding (KYC), decisiones automatizadas con IA y gobernanza local LOPDP\|H2]] | Biometría en *onboarding* (KYC), decisiones automatizadas con IA y gobernanza local LOPDP | P1 y P3 (impacto en P4) | LOPDP (arts. 2–3, 4, 7–10, 12–17, 20, 25–26, 48, 62), RGLOPDP (arts. 3, 29–32, 86) y Resoluciones SPDP 2025/2026 | **Alta** |
+| [[#H2 — Biometría en onboarding (KYC), decisiones automatizadas con IA y gobernanza local LOPDP\|H2]] | Biometría en onboarding (KYC), decisiones automatizadas con IA y gobernanza local LOPDP | P1 y P3 (impacto en P4) | LOPDP (arts. 2–3, 4, 7–10, 12–17, 20, 25–26, 48, 62), RGLOPDP (arts. 3, 29–32, 86) y Resoluciones SPDP 2025/2026 | **Alta** |
 | [[#H3 — Flujos internacionales hacia subprocesadores y contratación electrónica B2C no localizada\|H3]] | Flujos internacionales hacia subprocesadores y contratación electrónica B2C no localizada | P2 y P4 (aceptación en P1) | LOPDP (arts. 34, 55–60), Resoluciones SPDP 2025-0006-R y 2026-0004-R, Ley de Comercio Electrónico y Ley de Defensa del Consumidor | **Alta** |
 
 ---
@@ -17,14 +17,14 @@
 
 * **Proceso de la empresa vinculado:**
   * [[01-Caracterizacion-Empresa#P4 - Atención de derechos de privacidad, soporte y transferencia internacional de datos|P4 — Atención de derechos de privacidad, soporte y transferencia internacional de datos]], con acceso directo a la información capturada en [[01-Caracterizacion-Empresa#P1 - Onboarding digital y verificación de identidad (KYC / KYB)|P1 (KYC/KYB)]] y [[01-Caracterizacion-Empresa#P2 - Procesamiento de dinero electrónico, pagos, tarjetas y transferencias transfronterizas|P2 (pagos y tarjetas)]].
-  * *Hecho documentado:* Revolut opera un soporte remoto centralizado (`support@revolut.com` y chat en app) con empleados que acceden a sistemas internos de clientes; en septiembre de 2022 sufrió un acceso no autorizado vía ingeniería social contra herramientas de soporte ([[05-Caso-Real]]).
+  * *Hecho documentado:* Revolut opera un soporte remoto centralizado (`support@revolut.com` y chat en app) con empleados que acceden a sistemas internos de clientes; en septiembre de 2022 sufrió un acceso no autorizado vía ingeniería social según el informe preliminar de la autoridad lituana. La exposición a través de soporte es el escenario que evaluamos ([[05-Caso-Real]]).
   * *Condición pendiente de confirmar:* Clasificación exacta del servicio bajo la normativa de ciberseguridad de 2026 y supervisor sectorial aplicable según el modelo jurídico de entrada elegido ([[02-Marco-Regulatorio#7. Ciberseguridad y normativa ecuatoriana aplicable]]).
 
 * **Obligación normativa aplicable:**
   * **Seguridad y notificación de vulneraciones ([[02-Marco-Regulatorio#7. Ciberseguridad y normativa ecuatoriana aplicable]]):**
     * **LOPDP, arts. 37 y 39–42:** exigir medidas de seguridad técnicas y organizativas acordes con el riesgo y protección desde el diseño.
     * **LOPDP, art. 43 (reformado el 22 de mayo de 2026) y art. 46:** respetar los plazos obligatorios de notificación de vulneraciones de datos personales: encargado al responsable en hasta **2 días término**; responsable a la SPDP, regulador competente y CSIRT en hasta **5 días término** (mediante el canal previsto en la **Resolución SPDP-SPD-2026-0040-R, art. 8**); y responsable a los titulares afectados en hasta **3 días término**.
-    * **Ley Orgánica para el Fortalecimiento de la Ciberseguridad (mayo de 2026), arts. 20-A, 20-I y 20-K:** gestión de riesgos y coordinación/reporte de incidentes críticos (incluyendo ventana de 72 horas ante MINTEL/CSIRT en los supuestos comprendidos por la clasificación y esfera de control del prestador digital).
+    * **Ley Orgánica para el Fortalecimiento de la Ciberseguridad (mayo de 2026), arts. 20-A, 20-G, 20-I y 20-K:** gestión de riesgos y coordinación/reporte de incidentes críticos (incluyendo aviso inmediato al ente rector, hasta 72 horas desde la detección en los supuestos comprendidos por la clasificación y esfera de control del prestador digital).
   * **Delitos informáticos y responsabilidad corporativa ([[02-Marco-Regulatorio#1. Código Orgánico Integral Penal y delitos informáticos]]):**
     * **COIP, arts. 14, 178, 229 y 234:** jurisdicción por efectos en Ecuador y tipificación de vulneración a la intimidad, revelación ilegal de bases de datos y acceso no consentido a sistemas informáticos.
     * **COIP, arts. 234.3, 49, 71 y 45.7.d:** responsabilidad penal de personas jurídicas cuando concurren los requisitos legales y relevancia de los programas de cumplimiento como atenuante.
@@ -32,7 +32,7 @@
 
 * **Riesgo identificado:**
   * Compromiso de credenciales de agentes de soporte mediante ingeniería social o abuso de permisos excesivos, permitiendo la exfiltración de datos identificativos, biométricos y financieros de residentes ecuatorianos almacenados en la infraestructura global.
-  * Incumplimiento de los plazos de notificación escalonados de Ecuador (2, 3 y 5 días término en la LOPDP y 72 horas en incidentes críticos de ciberseguridad), lo que deriva en infracciones graves sancionables con multas del **0,7 % al 1 % del volumen de negocio** (LOPDP, arts. 67–73), exposición en investigaciones penales bajo el COIP y daño reputacional inmediato en el lanzamiento local.
+  * Incumplimiento de los plazos de notificación escalonados de Ecuador (2, 3 y 5 días término en la LOPDP y 72 horas si aplican los arts. 20-G y 20-K), lo que podría dar lugar, si se configura una infracción grave, a sanciones con multas del **0,7 % al 1 % del volumen de negocio** (LOPDP, arts. 67–73), exposición en investigaciones penales bajo el COIP y daño reputacional inmediato en el lanzamiento local.
 
 * **Acción propuesta:**
   * Endurecer el control de acceso a las herramientas internas de soporte aplicando el **principio de mínimo privilegio (RBAC)**, enmascaramiento por defecto de campos sensibles (documentos, biometría, datos parciales de tarjeta) y elevación temporal auditable (*Just-in-Time*).
@@ -50,7 +50,7 @@
 
 ---
 
-## H2 — Biometría en *onboarding* (KYC), decisiones automatizadas con IA y gobernanza local LOPDP
+## H2 — Biometría en onboarding (KYC), decisiones automatizadas con IA y gobernanza local LOPDP
 
 * **Proceso de la empresa vinculado:**
   * [[01-Caracterizacion-Empresa#P1 - Onboarding digital y verificación de identidad (KYC / KYB)|P1 — Onboarding digital y verificación de identidad (KYC / KYB)]] (captura de rostro/voz para reconocimiento biométrico) y [[01-Caracterizacion-Empresa#P3 - Monitoreo antifraude, prevención de lavado (AML) y decisiones automatizadas con IA|P3 — Monitoreo antifraude, prevención de lavado (AML) y decisiones automatizadas con IA]] (biometría conductual, perfilamiento y bloqueos automáticos sin intervención humana inicial), con reflejo en [[01-Caracterizacion-Empresa#P4 - Atención de derechos de privacidad, soporte y transferencia internacional de datos|P4]] para el ejercicio de derechos.
