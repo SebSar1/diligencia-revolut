@@ -137,12 +137,18 @@ Los enlaces normativos llevan al texto completo y, cuando procede, a la página 
 
 ---
 
-## 4. Fuentes del Caso Real Comparable (Persona 4)
+## 4. Fuentes del Caso Real Comparable
 
-- [Inspección de Protección de Datos de Lituania, 20 de septiembre de 2022](https://vdai.lrv.lt/en/news/the-state-data-protection-inspectorate-has-initiated-an-investigation-regarding-personal-data-breach-in-revolut/). El apartado «Brief information about the PDB» describe el incidente y los datos potencialmente afectados. Véase [[05-Caso-Real]].
+- **Inspección Estatal de Protección de Datos de Lituania (Valstybinė duomenų apsaugos inspekcija — VDAI).** (2022, 20 de septiembre). *The State Data Protection Inspectorate has initiated an investigation regarding personal data breach in Revolut*. Comunicado oficial sobre la apertura de investigación por la brecha de seguridad ocurrida en septiembre de 2022 mediante ingeniería social contra herramientas de soporte. El apartado «Brief information about the PDB» describe el incidente, el vector de ataque y las categorías de datos personales potencialmente afectadas (más de 50.000 clientes a nivel mundial). Sustenta el análisis de precedentes y controles preventivos en [[05-Caso-Real]] y [[04-Decision-Prioritaria]].
+  - URL: https://vdai.lrv.lt/en/news/the-state-data-protection-inspectorate-has-initiated-an-investigation-regarding-personal-data-breach-in-revolut
+
+- **Trazabilidad normativa aplicada en la priorización (cruce con el apartado 3):** Las disposiciones ecuatorianas utilizadas para evaluar el plazo de notificación y la prioridad del Hallazgo H1 en [[04-Decision-Prioritaria]] y [[05-Caso-Real]] —**LOPDP** (arts. 37, 39–43 reformado el 22 de mayo de 2026, 46 y 67–73), **Resolución SPDP-SPD-2026-0040-R** (art. 8), **Ley Orgánica para el Fortalecimiento de la Ciberseguridad** (mayo de 2026, arts. 20-A, 20-I y 20-K) y **COIP** (arts. 45.7.d, 229 y 234.3)— se encuentran consolidadas y verificadas en el **apartado 3 (Marco Normativo Oficial del Ecuador)** de este documento.
 
 ## 5. Bibliografía y Referencias Complementarias
 
 - [Aviso de privacidad de Revolut](https://www.revolut.com/legal/privacy/). Contrastar con la copia fechada en el apartado 1 para determinar las prácticas declaradas en el mercado de origen.
 - [Portal jurídico de Revolut](https://www.revolut.com/legal/). Identificar la entidad y versión de los términos para cada mercado.
 - [Centro de ayuda de Revolut](https://help.revolut.com/en-IT/help/more/security-data-privacy/). Orientaciones generales de seguridad al usuario.
+
+
+
