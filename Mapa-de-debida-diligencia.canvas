@@ -7,7 +7,7 @@
       "color": "4",
       "x": -35,
       "y": 380,
-      "width": 2710,
+      "width": 3485,
       "height": 335
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "id": "h11",
-      "x": 465,
+      "x": 620,
       "y": 410,
       "width": 315,
       "height": 285,
@@ -31,7 +31,7 @@
     },
     {
       "id": "h12",
-      "x": 930,
+      "x": 1240,
       "y": 410,
       "width": 315,
       "height": 285,
@@ -40,7 +40,7 @@
     },
     {
       "id": "h13",
-      "x": 1395,
+      "x": 1860,
       "y": 410,
       "width": 315,
       "height": 285,
@@ -49,7 +49,7 @@
     },
     {
       "id": "h14",
-      "x": 1860,
+      "x": 2480,
       "y": 410,
       "width": 315,
       "height": 285,
@@ -58,7 +58,7 @@
     },
     {
       "id": "h15",
-      "x": 2325,
+      "x": 3100,
       "y": 410,
       "width": 315,
       "height": 285,
@@ -73,7 +73,7 @@
       "color": "5",
       "x": -35,
       "y": 790,
-      "width": 2710,
+      "width": 3485,
       "height": 335
     },
     {
@@ -88,7 +88,7 @@
     },
     {
       "id": "h21",
-      "x": 465,
+      "x": 620,
       "y": 820,
       "width": 315,
       "height": 285,
@@ -97,7 +97,7 @@
     },
     {
       "id": "h22",
-      "x": 930,
+      "x": 1240,
       "y": 820,
       "width": 315,
       "height": 285,
@@ -106,7 +106,7 @@
     },
     {
       "id": "h23",
-      "x": 1395,
+      "x": 1860,
       "y": 820,
       "width": 315,
       "height": 285,
@@ -115,7 +115,7 @@
     },
     {
       "id": "h24",
-      "x": 1860,
+      "x": 2480,
       "y": 820,
       "width": 315,
       "height": 285,
@@ -124,7 +124,7 @@
     },
     {
       "id": "h25",
-      "x": 2325,
+      "x": 3100,
       "y": 820,
       "width": 315,
       "height": 285,
@@ -139,7 +139,7 @@
       "color": "6",
       "x": -35,
       "y": 1200,
-      "width": 2710,
+      "width": 3485,
       "height": 335
     },
     {
@@ -154,7 +154,7 @@
     },
     {
       "id": "h31",
-      "x": 465,
+      "x": 620,
       "y": 1230,
       "width": 315,
       "height": 285,
@@ -163,7 +163,7 @@
     },
     {
       "id": "h32",
-      "x": 930,
+      "x": 1240,
       "y": 1230,
       "width": 315,
       "height": 285,
@@ -172,7 +172,7 @@
     },
     {
       "id": "h33",
-      "x": 1395,
+      "x": 1860,
       "y": 1230,
       "width": 315,
       "height": 285,
@@ -181,7 +181,7 @@
     },
     {
       "id": "h34",
-      "x": 1860,
+      "x": 2480,
       "y": 1230,
       "width": 315,
       "height": 285,
@@ -190,7 +190,7 @@
     },
     {
       "id": "h35",
-      "x": 2325,
+      "x": 3100,
       "y": 1230,
       "width": 315,
       "height": 285,
@@ -202,7 +202,7 @@
       "id": "intro",
       "x": 0,
       "y": 0,
-      "width": 550,
+      "width": 675,
       "height": 275,
       "color": "5",
       "type": "text",
@@ -210,9 +210,9 @@
     },
     {
       "id": "priority",
-      "x": 730,
+      "x": 1040,
       "y": 0,
-      "width": 615,
+      "width": 825,
       "height": 275,
       "color": "4",
       "type": "text",
@@ -220,9 +220,9 @@
     },
     {
       "id": "proof",
-      "x": 1530,
+      "x": 2385,
       "y": 0,
-      "width": 810,
+      "width": 1015,
       "height": 275,
       "type": "text",
       "text": "## ¿Cómo lo comprobaríamos?\nPedir a un agente de prueba que resuelva una consulta de pago. Debe poder ver su estado, con el documento oculto. Verificar el registro de la consulta y ensayar quién avisaría a quién y cuándo.\n\n[[02-Marco-Regulatorio#Rutas de notificación de una vulneración de datos personales|Rutas de aviso]] · [[Fuentes|Abrir fuentes]] · [[Uso-de-IA|Verificaciones con IA]]"
@@ -238,7 +238,7 @@
     },
     {
       "id": "note1",
-      "x": 565,
+      "x": 755,
       "y": 1690,
       "width": 380,
       "height": 300,
@@ -247,7 +247,7 @@
     },
     {
       "id": "note2",
-      "x": 1130,
+      "x": 1510,
       "y": 1690,
       "width": 380,
       "height": 300,
@@ -256,7 +256,7 @@
     },
     {
       "id": "note3",
-      "x": 1695,
+      "x": 2265,
       "y": 1690,
       "width": 380,
       "height": 300,
@@ -265,7 +265,7 @@
     },
     {
       "id": "note4",
-      "x": 2260,
+      "x": 3020,
       "y": 1690,
       "width": 380,
       "height": 300,
@@ -283,7 +283,7 @@
     },
     {
       "id": "note6",
-      "x": 565,
+      "x": 755,
       "y": 2075,
       "width": 380,
       "height": 300,
@@ -292,7 +292,7 @@
     },
     {
       "id": "note7",
-      "x": 1130,
+      "x": 1510,
       "y": 2075,
       "width": 380,
       "height": 300,
@@ -301,7 +301,7 @@
     },
     {
       "id": "note8",
-      "x": 1695,
+      "x": 2265,
       "y": 2075,
       "width": 380,
       "height": 300,
@@ -310,7 +310,7 @@
     },
     {
       "id": "note9",
-      "x": 2260,
+      "x": 3020,
       "y": 2075,
       "width": 380,
       "height": 300,
@@ -333,7 +333,7 @@
       "toNode": "h12",
       "fromSide": "right",
       "toSide": "left",
-      "label": "si se incumple"
+      "label": "si falla"
     },
     {
       "id": "edge2",
@@ -341,7 +341,7 @@
       "toNode": "h13",
       "fromSide": "right",
       "toSide": "left",
-      "label": "se reduce con"
+      "label": "se trata con"
     },
     {
       "id": "edge3",
@@ -357,7 +357,7 @@
       "toNode": "h15",
       "fromSide": "right",
       "toSide": "left",
-      "label": "aporta como prueba"
+      "label": "acredita"
     },
     {
       "id": "edge5",
@@ -373,7 +373,7 @@
       "toNode": "h22",
       "fromSide": "right",
       "toSide": "left",
-      "label": "si se incumple"
+      "label": "si falla"
     },
     {
       "id": "edge7",
@@ -381,7 +381,7 @@
       "toNode": "h23",
       "fromSide": "right",
       "toSide": "left",
-      "label": "se reduce con"
+      "label": "se trata con"
     },
     {
       "id": "edge8",
@@ -397,7 +397,7 @@
       "toNode": "h25",
       "fromSide": "right",
       "toSide": "left",
-      "label": "aporta como prueba"
+      "label": "acredita"
     },
     {
       "id": "edge10",
@@ -413,7 +413,7 @@
       "toNode": "h32",
       "fromSide": "right",
       "toSide": "left",
-      "label": "si se incumple"
+      "label": "si falla"
     },
     {
       "id": "edge12",
@@ -421,7 +421,7 @@
       "toNode": "h33",
       "fromSide": "right",
       "toSide": "left",
-      "label": "se reduce con"
+      "label": "se trata con"
     },
     {
       "id": "edge13",
@@ -437,7 +437,7 @@
       "toNode": "h35",
       "fromSide": "right",
       "toSide": "left",
-      "label": "aporta como prueba"
+      "label": "acredita"
     },
     {
       "id": "edge15",
@@ -453,7 +453,7 @@
       "toNode": "proof",
       "fromSide": "right",
       "toSide": "left",
-      "label": "se verifica mediante"
+      "label": "se verifica con"
     },
     {
       "id": "edge17",
@@ -485,7 +485,7 @@
       "toNode": "note4",
       "fromSide": "right",
       "toSide": "left",
-      "label": "se contrasta con"
+      "label": "se apoya en"
     },
     {
       "id": "edge21",
@@ -509,7 +509,7 @@
       "toNode": "note8",
       "fromSide": "right",
       "toSide": "left",
-      "label": "se amplía con"
+      "label": "complementa"
     },
     {
       "id": "edge24",
