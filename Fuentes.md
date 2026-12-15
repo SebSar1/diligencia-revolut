@@ -139,10 +139,10 @@ Las referencias añadidas para el marco regulatorio, verificadas al 13 de diciem
 
 ## 4. Fuentes del Caso Real Comparable (Persona 4)
 
-*(Pendiente de completar por Persona 4)*
-
----
+- [Inspección de Protección de Datos de Lituania, 20 de septiembre de 2022](https://vdai.lrv.lt/en/news/the-state-data-protection-inspectorate-has-initiated-an-investigation-regarding-personal-data-breach-in-revolut/). El apartado «Brief information about the PDB» describe el incidente y los datos potencialmente afectados. Véase [[05-Caso-Real]].
 
 ## 5. Bibliografía y Referencias Complementarias
 
-*(Pendiente de consolidar por Persona 2 / Persona 5)*
+- [Aviso de privacidad de Revolut](https://www.revolut.com/legal/privacy/). Contrastar con la copia fechada en el apartado 1 para determinar las prácticas declaradas en el mercado de origen.
+- [Portal jurídico de Revolut](https://www.revolut.com/legal/). Identificar la entidad y versión de los términos para cada mercado.
+- [Centro de ayuda de Revolut](https://help.revolut.com/en-IT/help/more/security-data-privacy/). Orientaciones generales de seguridad al usuario.
